@@ -1,0 +1,17 @@
+{
+  "name": "windows-desktop-automation-assessment",
+  "version": "1.0.0",
+  "description": "JS UI automation for Windows Calculator and Notepad using Appium/WinAppDriver",
+  "private": true,
+  "scripts": {
+    "test": "mocha \"test/**/*.spec.js\" --timeout 180000 --reporter mocha-junit-reporter --reporter-options mochaFile=reports/junit/results.xml",
+    "test:spec": "mocha \"test/**/*.spec.js\" --timeout 180000",
+    "check": "node --check test/windows-calc-notepad.e2e.spec.js"
+  },
+  "devDependencies": {
+    "chai": "^4.5.0",
+    "mocha": "^10.8.2",
+    "mocha-junit-reporter": "^2.2.1",
+    "webdriverio": "^9.20.0"
+  }
+}

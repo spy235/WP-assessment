@@ -1,0 +1,511 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="1" failures="0" errors="0" skipped="0">
+  <testsuite name="Native Calculator calculations" timestamp="2026-12-24T16:00:19" time="30.75" tests="1" failures="0" errors="0" skipped="0">
+    <properties>
+      <property name="specId" value="0"/>
+      <property name="suiteName" value="Native Calculator calculations"/>
+      <property name="capabilities" value="android.emulator-5554"/>
+      <property name="file" value="file:///C:/Users/YashasJ/Downloads/Assessment/MobileApp/tests/specs/calculator.e2e.js"/>
+    </properties>
+    <testcase classname="android.emulator-5554.Native_Calculator_calculations" name="validates all required expressions and clears history" time="29.633">
+      <system-out><![CDATA[
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.google.android.calculator:id/clr"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/clr"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.google.android.calculator:id/clr"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/clr"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.android.calculator2:id/clr"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/clr"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.android.calculator2:id/clr"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/clr"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.ulsumobile.calculator:id/iv_c"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_c"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.ulsumobile.calculator:id/iv_c"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_c"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element/00000000-0000-00a5-ffff-ffff00000017/click - {}
+RESULT: {}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.google.android.calculator:id/digit_2"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/digit_2"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.google.android.calculator:id/digit_2"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/digit_2"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.android.calculator2:id/digit_2"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/digit_2"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.android.calculator2:id/digit_2"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/digit_2"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.ulsumobile.calculator:id/iv_2"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_2"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.ulsumobile.calculator:id/iv_2"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_2"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element/00000000-0000-00a5-ffff-ffff00000037/click - {}
+RESULT: {}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.google.android.calculator:id/digit_5"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/digit_5"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.google.android.calculator:id/digit_5"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/digit_5"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.android.calculator2:id/digit_5"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/digit_5"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.android.calculator2:id/digit_5"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/digit_5"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.ulsumobile.calculator:id/iv_5"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_5"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.ulsumobile.calculator:id/iv_5"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_5"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element/00000000-0000-00a5-ffff-ffff0000002d/click - {}
+RESULT: {}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.google.android.calculator:id/op_add"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/op_add"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.google.android.calculator:id/op_add"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/op_add"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.android.calculator2:id/op_add"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/op_add"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.android.calculator2:id/op_add"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/op_add"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.ulsumobile.calculator:id/iv_jia"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_jia"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.ulsumobile.calculator:id/iv_jia"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_jia"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element/00000000-0000-00a5-ffff-ffff0000001d/click - {}
+RESULT: {}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.google.android.calculator:id/digit_1"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/digit_1"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.google.android.calculator:id/digit_1"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/digit_1"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.android.calculator2:id/digit_1"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/digit_1"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.android.calculator2:id/digit_1"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/digit_1"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.ulsumobile.calculator:id/iv_1"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_1"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.ulsumobile.calculator:id/iv_1"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_1"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element/00000000-0000-00a5-ffff-ffff00000035/click - {}
+RESULT: {}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.google.android.calculator:id/digit_5"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/digit_5"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.google.android.calculator:id/digit_5"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/digit_5"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.android.calculator2:id/digit_5"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/digit_5"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.android.calculator2:id/digit_5"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/digit_5"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.ulsumobile.calculator:id/iv_5"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_5"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.ulsumobile.calculator:id/iv_5"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_5"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element/00000000-0000-00a5-ffff-ffff0000002d/click - {}
+RESULT: {}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.google.android.calculator:id/eq"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/eq"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.google.android.calculator:id/eq"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/eq"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.android.calculator2:id/eq"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/eq"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.android.calculator2:id/eq"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/eq"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.ulsumobile.calculator:id/iv_deng"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_deng"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.ulsumobile.calculator:id/iv_deng"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_deng"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element/00000000-0000-00a5-ffff-ffff00000045/click - {}
+RESULT: {}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.google.android.calculator:id/op_mul"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/op_mul"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.google.android.calculator:id/op_mul"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/op_mul"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.android.calculator2:id/op_mul"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/op_mul"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.android.calculator2:id/op_mul"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/op_mul"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.ulsumobile.calculator:id/iv_cheng"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_cheng"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.ulsumobile.calculator:id/iv_cheng"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_cheng"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element/00000000-0000-00a5-ffff-ffff00000031/click - {}
+RESULT: {}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.google.android.calculator:id/digit_3"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/digit_3"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.google.android.calculator:id/digit_3"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/digit_3"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.android.calculator2:id/digit_3"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/digit_3"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.android.calculator2:id/digit_3"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/digit_3"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.ulsumobile.calculator:id/iv_3"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_3"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.ulsumobile.calculator:id/iv_3"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_3"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element/00000000-0000-00a5-ffff-ffff00000039/click - {}
+RESULT: {}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.google.android.calculator:id/eq"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/eq"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.google.android.calculator:id/eq"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/eq"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.android.calculator2:id/eq"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/eq"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.android.calculator2:id/eq"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/eq"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.ulsumobile.calculator:id/iv_deng"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_deng"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.ulsumobile.calculator:id/iv_deng"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_deng"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element/00000000-0000-00a5-ffff-ffff00000045/click - {}
+RESULT: {}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.google.android.calculator:id/op_sub"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/op_sub"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.google.android.calculator:id/op_sub"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/op_sub"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.android.calculator2:id/op_sub"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/op_sub"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.android.calculator2:id/op_sub"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/op_sub"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.ulsumobile.calculator:id/iv_jian"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_jian"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.ulsumobile.calculator:id/iv_jian"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_jian"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element/00000000-0000-00a5-ffff-ffff00000027/click - {}
+RESULT: {}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.google.android.calculator:id/digit_1"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/digit_1"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.google.android.calculator:id/digit_1"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/digit_1"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.android.calculator2:id/digit_1"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/digit_1"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.android.calculator2:id/digit_1"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/digit_1"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.ulsumobile.calculator:id/iv_1"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_1"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.ulsumobile.calculator:id/iv_1"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_1"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element/00000000-0000-00a5-ffff-ffff00000035/click - {}
+RESULT: {}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.google.android.calculator:id/digit_0"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/digit_0"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.google.android.calculator:id/digit_0"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/digit_0"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.android.calculator2:id/digit_0"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/digit_0"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.android.calculator2:id/digit_0"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/digit_0"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.ulsumobile.calculator:id/iv_0"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_0"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.ulsumobile.calculator:id/iv_0"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_0"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element/00000000-0000-00a5-ffff-ffff00000041/click - {}
+RESULT: {}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.google.android.calculator:id/eq"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/eq"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.google.android.calculator:id/eq"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/eq"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.android.calculator2:id/eq"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/eq"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.android.calculator2:id/eq"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/eq"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.ulsumobile.calculator:id/iv_deng"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_deng"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.ulsumobile.calculator:id/iv_deng"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_deng"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element/00000000-0000-00a5-ffff-ffff00000045/click - {}
+RESULT: {}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.ulsumobile.calculator:id/edit_input"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/edit_input"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.ulsumobile.calculator:id/edit_input"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/edit_input"}
+COMMAND: GET /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element/00000000-0000-00a5-ffff-ffff00000011/text - {}
+RESULT: {}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.google.android.calculator:id/clr"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/clr"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.google.android.calculator:id/clr"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/clr"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.android.calculator2:id/clr"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/clr"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.android.calculator2:id/clr"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/clr"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.ulsumobile.calculator:id/iv_c"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_c"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.ulsumobile.calculator:id/iv_c"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_c"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element/00000000-0000-00a5-ffff-ffff00000017/click - {}
+RESULT: {}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.google.android.calculator:id/digit_1"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/digit_1"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.google.android.calculator:id/digit_1"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/digit_1"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.android.calculator2:id/digit_1"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/digit_1"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.android.calculator2:id/digit_1"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/digit_1"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.ulsumobile.calculator:id/iv_1"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_1"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.ulsumobile.calculator:id/iv_1"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_1"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element/00000000-0000-00a5-ffff-ffff00000035/click - {}
+RESULT: {}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.google.android.calculator:id/digit_2"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/digit_2"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.google.android.calculator:id/digit_2"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/digit_2"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.android.calculator2:id/digit_2"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/digit_2"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.android.calculator2:id/digit_2"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/digit_2"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.ulsumobile.calculator:id/iv_2"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_2"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.ulsumobile.calculator:id/iv_2"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_2"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element/00000000-0000-00a5-ffff-ffff00000037/click - {}
+RESULT: {}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.google.android.calculator:id/digit_5"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/digit_5"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.google.android.calculator:id/digit_5"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/digit_5"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.android.calculator2:id/digit_5"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/digit_5"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.android.calculator2:id/digit_5"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/digit_5"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.ulsumobile.calculator:id/iv_5"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_5"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.ulsumobile.calculator:id/iv_5"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_5"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element/00000000-0000-00a5-ffff-ffff0000002d/click - {}
+RESULT: {}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.google.android.calculator:id/op_div"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/op_div"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.google.android.calculator:id/op_div"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/op_div"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.android.calculator2:id/op_div"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/op_div"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.android.calculator2:id/op_div"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/op_div"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.ulsumobile.calculator:id/iv_chu"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_chu"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.ulsumobile.calculator:id/iv_chu"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_chu"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element/00000000-0000-00a5-ffff-ffff0000003b/click - {}
+RESULT: {}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.google.android.calculator:id/digit_5"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/digit_5"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.google.android.calculator:id/digit_5"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/digit_5"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.android.calculator2:id/digit_5"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/digit_5"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.android.calculator2:id/digit_5"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/digit_5"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.ulsumobile.calculator:id/iv_5"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_5"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.ulsumobile.calculator:id/iv_5"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_5"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element/00000000-0000-00a5-ffff-ffff0000002d/click - {}
+RESULT: {}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.google.android.calculator:id/op_add"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/op_add"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.google.android.calculator:id/op_add"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/op_add"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.android.calculator2:id/op_add"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/op_add"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.android.calculator2:id/op_add"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/op_add"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.ulsumobile.calculator:id/iv_jia"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_jia"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.ulsumobile.calculator:id/iv_jia"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_jia"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element/00000000-0000-00a5-ffff-ffff0000001d/click - {}
+RESULT: {}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.google.android.calculator:id/digit_1"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/digit_1"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.google.android.calculator:id/digit_1"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/digit_1"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.android.calculator2:id/digit_1"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/digit_1"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.android.calculator2:id/digit_1"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/digit_1"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.ulsumobile.calculator:id/iv_1"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_1"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.ulsumobile.calculator:id/iv_1"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_1"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element/00000000-0000-00a5-ffff-ffff00000035/click - {}
+RESULT: {}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.google.android.calculator:id/digit_8"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/digit_8"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.google.android.calculator:id/digit_8"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/digit_8"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.android.calculator2:id/digit_8"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/digit_8"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.android.calculator2:id/digit_8"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/digit_8"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.ulsumobile.calculator:id/iv_8"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_8"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.ulsumobile.calculator:id/iv_8"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_8"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element/00000000-0000-00a5-ffff-ffff00000023/click - {}
+RESULT: {}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.google.android.calculator:id/eq"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/eq"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.google.android.calculator:id/eq"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/eq"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.android.calculator2:id/eq"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/eq"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.android.calculator2:id/eq"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/eq"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.ulsumobile.calculator:id/iv_deng"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_deng"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.ulsumobile.calculator:id/iv_deng"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_deng"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element/00000000-0000-00a5-ffff-ffff00000045/click - {}
+RESULT: {}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.ulsumobile.calculator:id/edit_input"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/edit_input"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.ulsumobile.calculator:id/edit_input"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/edit_input"}
+COMMAND: GET /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element/00000000-0000-00a5-ffff-ffff00000011/text - {}
+RESULT: {}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.google.android.calculator:id/clr"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/clr"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.google.android.calculator:id/clr"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/clr"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.android.calculator2:id/clr"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/clr"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.android.calculator2:id/clr"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/clr"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.ulsumobile.calculator:id/iv_c"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_c"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.ulsumobile.calculator:id/iv_c"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_c"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element/00000000-0000-00a5-ffff-ffff00000017/click - {}
+RESULT: {}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.google.android.calculator:id/digit_9"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/digit_9"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.google.android.calculator:id/digit_9"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/digit_9"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.android.calculator2:id/digit_9"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/digit_9"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.android.calculator2:id/digit_9"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/digit_9"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.ulsumobile.calculator:id/iv_9"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_9"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.ulsumobile.calculator:id/iv_9"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_9"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element/00000000-0000-00a5-ffff-ffff00000025/click - {}
+RESULT: {}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.google.android.calculator:id/digit_9"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/digit_9"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.google.android.calculator:id/digit_9"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/digit_9"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.android.calculator2:id/digit_9"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/digit_9"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.android.calculator2:id/digit_9"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/digit_9"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.ulsumobile.calculator:id/iv_9"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_9"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.ulsumobile.calculator:id/iv_9"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_9"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element/00000000-0000-00a5-ffff-ffff00000025/click - {}
+RESULT: {}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.google.android.calculator:id/op_mul"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/op_mul"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.google.android.calculator:id/op_mul"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/op_mul"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.android.calculator2:id/op_mul"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/op_mul"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.android.calculator2:id/op_mul"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/op_mul"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.ulsumobile.calculator:id/iv_cheng"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_cheng"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.ulsumobile.calculator:id/iv_cheng"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_cheng"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element/00000000-0000-00a5-ffff-ffff00000031/click - {}
+RESULT: {}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.google.android.calculator:id/digit_2"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/digit_2"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.google.android.calculator:id/digit_2"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/digit_2"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.android.calculator2:id/digit_2"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/digit_2"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.android.calculator2:id/digit_2"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/digit_2"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.ulsumobile.calculator:id/iv_2"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_2"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.ulsumobile.calculator:id/iv_2"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_2"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element/00000000-0000-00a5-ffff-ffff00000037/click - {}
+RESULT: {}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.google.android.calculator:id/op_sub"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/op_sub"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.google.android.calculator:id/op_sub"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/op_sub"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.android.calculator2:id/op_sub"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/op_sub"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.android.calculator2:id/op_sub"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/op_sub"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.ulsumobile.calculator:id/iv_jian"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_jian"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.ulsumobile.calculator:id/iv_jian"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_jian"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element/00000000-0000-00a5-ffff-ffff00000027/click - {}
+RESULT: {}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.google.android.calculator:id/digit_4"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/digit_4"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.google.android.calculator:id/digit_4"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/digit_4"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.android.calculator2:id/digit_4"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/digit_4"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.android.calculator2:id/digit_4"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/digit_4"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.ulsumobile.calculator:id/iv_4"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_4"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.ulsumobile.calculator:id/iv_4"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_4"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element/00000000-0000-00a5-ffff-ffff0000002b/click - {}
+RESULT: {}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.google.android.calculator:id/digit_5"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/digit_5"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.google.android.calculator:id/digit_5"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/digit_5"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.android.calculator2:id/digit_5"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/digit_5"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.android.calculator2:id/digit_5"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/digit_5"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.ulsumobile.calculator:id/iv_5"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_5"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.ulsumobile.calculator:id/iv_5"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_5"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element/00000000-0000-00a5-ffff-ffff0000002d/click - {}
+RESULT: {}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.google.android.calculator:id/eq"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/eq"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.google.android.calculator:id/eq"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/eq"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.android.calculator2:id/eq"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/eq"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.android.calculator2:id/eq"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/eq"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.ulsumobile.calculator:id/iv_deng"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_deng"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.ulsumobile.calculator:id/iv_deng"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_deng"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element/00000000-0000-00a5-ffff-ffff00000045/click - {}
+RESULT: {}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.ulsumobile.calculator:id/edit_input"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/edit_input"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.ulsumobile.calculator:id/edit_input"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/edit_input"}
+COMMAND: GET /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element/00000000-0000-00a5-ffff-ffff00000011/text - {}
+RESULT: {}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.google.android.calculator:id/clr"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/clr"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.google.android.calculator:id/clr"}
+RESULT: {"using":"id","value":"com.google.android.calculator:id/clr"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.android.calculator2:id/clr"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/clr"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.android.calculator2:id/clr"}
+RESULT: {"using":"id","value":"com.android.calculator2:id/clr"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element - {"using":"id","value":"com.ulsumobile.calculator:id/iv_c"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_c"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/elements - {"using":"id","value":"com.ulsumobile.calculator:id/iv_c"}
+RESULT: {"using":"id","value":"com.ulsumobile.calculator:id/iv_c"}
+COMMAND: POST /session/9ed78b45-7916-4a53-a4a8-39d172e9904b/element/00000000-0000-00a5-ffff-ffff00000017/click - {}
+RESULT: {}
+COMMAND: DELETE /session/9ed78b45-7916-4a53-a4a8-39d172e9904b - {}
+RESULT: {}
+]]></system-out>
+    </testcase>
+  </testsuite>
+</testsuites>

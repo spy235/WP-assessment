@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Mocha Tests" time="7.631" tests="1" failures="1">
+  <testsuite name="Root Suite" timestamp="2026-12-24T09:27:21" tests="0" time="0.000" failures="0">
+  </testsuite>
+  <testsuite name="Calculator + Notepad desktop workflow" timestamp="2026-12-24T09:27:21" tests="1" file="C:\Users\YashasJ\Downloads\Assessment\WindowsApp\test\windows-calc-notepad.e2e.spec.js" time="7.630" failures="1">
+    <testcase name="Calculator + Notepad desktop workflow performs calculations, writes a timestamped summary, and validates reopened content" time="7.628" classname="performs calculations, writes a timestamped summary, and validates reopened content">
+      <failure message="WebDriverError: WinAppDriver.exe has not been found in any of these locations: C:\Program Files (x86)\Windows Application Driver\WinAppDriver.exe,C:\Program Files\Windows Application Driver\WinAppDriver.exe,C:\Program Files\Windows Application Driver\WinAppDriver.exe. Use the following driver script to install it: &apos;appium driver run windows install-wad &lt;optional_wad_version&gt;&apos;. Check https://github.com/microsoft/WinAppDriver/releases to list available server versions or drop the &apos;&lt;optional_wad_version&gt;&apos; argument to install the latest stable one. when running &quot;http://127.0.0.1:4723/wd/hub/session&quot; with method &quot;POST&quot;" type="Error"><![CDATA[Error: WebDriverError: WinAppDriver.exe has not been found in any of these locations: C:\Program Files (x86)\Windows Application Driver\WinAppDriver.exe,C:\Program Files\Windows Application Driver\WinAppDriver.exe,C:\Program Files\Windows Application Driver\WinAppDriver.exe. Use the following driver script to install it: 'appium driver run windows install-wad <optional_wad_version>'. Check https://github.com/microsoft/WinAppDriver/releases to list available server versions or drop the '<optional_wad_version>' argument to install the latest stable one. when running "http://127.0.0.1:4723/wd/hub/session" with method "POST"
+    at startWebDriverSession (file:///C:/Users/YashasJ/Downloads/Assessment/WindowsApp/node_modules/webdriver/build/node.js:1380:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async _WebDriver.newSession (file:///C:/Users/YashasJ/Downloads/Assessment/WindowsApp/node_modules/webdriver/build/node.js:1805:41)
+    at async remote (file:///C:/Users/YashasJ/Downloads/Assessment/WindowsApp/node_modules/webdriverio/build/node.js:10947:20)
+    at async Context.<anonymous> (test\windows-calc-notepad.e2e.spec.js:149:24)]]></failure>
+    </testcase>
+  </testsuite>
+</testsuites>

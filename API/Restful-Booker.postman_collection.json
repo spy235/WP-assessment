@@ -1,0 +1,119 @@
+{
+  "info": {
+    "name": "Restful Booker API",
+    "description": "Run in order. The collection creates one demo booking, exercises successful and rejected requests, then deletes the booking it created.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "https://restful-booker.herokuapp.com" },
+    { "key": "username", "value": "admin" },
+    { "key": "password", "value": "password123" },
+    { "key": "bookingId", "value": "" },
+    { "key": "token", "value": "" }
+  ],
+  "item": [
+    {
+      "name": "Create booking",
+      "event": [
+        { "listen": "prerequest", "script": { "exec": [
+          "pm.collectionVariables.unset('bookingId');",
+          "pm.collectionVariables.unset('token');",
+          "pm.collectionVariables.set('firstName', 'Auto-' + pm.variables.replaceIn('{{$guid}}'));"
+        ] } },
+        { "listen": "test", "script": { "exec": [
+          "pm.test('Created booking matches request and has a numeric ID', () => {",
+          "  pm.response.to.have.status(200);",
+          "  const { bookingid, booking } = pm.response.json();",
+          "  pm.expect(bookingid).to.be.a('number');",
+          "  pm.expect(booking).to.deep.equal(JSON.parse(pm.variables.replaceIn(pm.request.body.raw)));",
+          "  pm.collectionVariables.set('bookingId', String(bookingid));",
+          "  pm.collectionVariables.set('expectedBooking', JSON.stringify(booking));",
+          "});"
+        ] } }
+      ],
+      "request": {
+        "method": "POST", "url": "{{baseUrl}}/booking",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\n  \"firstname\": \"{{firstName}}\",\n  \"lastname\": \"Tester\",\n  \"totalprice\": 150,\n  \"depositpaid\": false,\n  \"bookingdates\": { \"checkin\": \"2030-05-01\", \"checkout\": \"2030-05-04\" },\n  \"additionalneeds\": \"Breakfast\"\n}" }
+      }
+    },
+    {
+      "name": "Retrieve booking",
+      "request": { "method": "GET", "url": "{{baseUrl}}/booking/{{bookingId}}", "header": [{ "key": "Accept", "value": "application/json" }] },
+      "event": [{ "listen": "test", "script": { "exec": [
+        "pm.test('Retrieved booking matches created booking', () => { pm.response.to.have.status(200); pm.expect(pm.response.json()).to.deep.equal(JSON.parse(pm.collectionVariables.get('expectedBooking'))); });"
+      ] } }]
+    },
+    {
+      "name": "Reject update without token",
+      "protocolProfileBehavior": { "disableCookies": true },
+      "request": {
+        "method": "PUT", "url": "{{baseUrl}}/booking/{{bookingId}}",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{{expectedBooking}}" }
+      },
+      "event": [{ "listen": "test", "script": { "exec": ["pm.test('Forbidden', () => pm.response.to.have.status(403));"] } }]
+    },
+    {
+      "name": "Reject delete with invalid token",
+      "protocolProfileBehavior": { "disableCookies": true },
+      "request": { "method": "DELETE", "url": "{{baseUrl}}/booking/{{bookingId}}", "header": [{ "key": "Cookie", "value": "token=invalid-token" }] },
+      "event": [{ "listen": "test", "script": { "exec": ["pm.test('Forbidden', () => pm.response.to.have.status(403));"] } }]
+    },
+    {
+      "name": "Reject invalid credentials",
+      "request": {
+        "method": "POST", "url": "{{baseUrl}}/auth",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\"username\":\"{{username}}\",\"password\":\"wrong-password\"}" }
+      },
+      "event": [{ "listen": "test", "script": { "exec": [
+        "pm.test('Bad credentials returned without token', () => { pm.response.to.have.status(200); const body = pm.response.json(); pm.expect(body.reason).to.equal('Bad credentials'); pm.expect(body.token).not.to.be.ok; });"
+      ] } }]
+    },
+    {
+      "name": "Reject malformed booking ID",
+      "request": { "method": "GET", "url": "{{baseUrl}}/booking/not-a-number" },
+      "event": [{ "listen": "test", "script": { "exec": ["pm.test('Not found', () => pm.response.to.have.status(404));"] } }]
+    },
+    {
+      "name": "Generate token",
+      "request": {
+        "method": "POST", "url": "{{baseUrl}}/auth",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\"username\":\"{{username}}\",\"password\":\"{{password}}\"}" }
+      },
+      "event": [{ "listen": "test", "script": { "exec": [
+        "pm.test('Valid credentials return a token', () => { pm.response.to.have.status(200); const token = pm.response.json().token; pm.expect(token).to.be.a('string').and.not.empty; pm.collectionVariables.set('token', token); });"
+      ] } }]
+    },
+    {
+      "name": "Update booking",
+      "request": {
+        "method": "PUT", "url": "{{baseUrl}}/booking/{{bookingId}}",
+        "header": [{ "key": "Content-Type", "value": "application/json" }, { "key": "Cookie", "value": "token={{token}}" }],
+        "body": { "mode": "raw", "raw": "{\n  \"firstname\": \"{{firstName}}\",\n  \"lastname\": \"Tester\",\n  \"totalprice\": 180,\n  \"depositpaid\": true,\n  \"bookingdates\": { \"checkin\": \"2030-05-01\", \"checkout\": \"2030-05-04\" },\n  \"additionalneeds\": \"Late Checkout\"\n}" }
+      },
+      "event": [{ "listen": "test", "script": { "exec": [
+        "pm.test('Updated booking matches request', () => { pm.response.to.have.status(200); const updated = JSON.parse(pm.variables.replaceIn(pm.request.body.raw)); pm.expect(pm.response.json()).to.deep.equal(updated); pm.collectionVariables.set('expectedBooking', JSON.stringify(updated)); });"
+      ] } }]
+    },
+    {
+      "name": "Verify updated booking",
+      "request": { "method": "GET", "url": "{{baseUrl}}/booking/{{bookingId}}", "header": [{ "key": "Accept", "value": "application/json" }] },
+      "event": [{ "listen": "test", "script": { "exec": [
+        "pm.test('Update persisted', () => { pm.response.to.have.status(200); pm.expect(pm.response.json()).to.deep.equal(JSON.parse(pm.collectionVariables.get('expectedBooking'))); });"
+      ] } }]
+    },
+    {
+      "name": "Delete booking",
+      "request": { "method": "DELETE", "url": "{{baseUrl}}/booking/{{bookingId}}", "header": [{ "key": "Cookie", "value": "token={{token}}" }] },
+      "event": [{ "listen": "test", "script": { "exec": ["pm.test('Booking deleted', () => pm.expect(pm.response.code).to.be.oneOf([200, 201]));"] } }]
+    },
+    {
+      "name": "Verify deleted booking",
+      "request": { "method": "GET", "url": "{{baseUrl}}/booking/{{bookingId}}" },
+      "event": [{ "listen": "test", "script": { "exec": ["pm.test('Deleted booking is not found', () => pm.response.to.have.status(404));"] } }]
+    }
+  ]
+}
