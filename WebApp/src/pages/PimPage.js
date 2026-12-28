@@ -2,6 +2,7 @@
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.PimPage = void 0;
 const test_1 = require("@playwright/test");
+const node_crypto_1 = require("node:crypto");
 class PimPage {
     page;
     constructor(page) {
@@ -32,7 +33,8 @@ class PimPage {
         await this.page.getByRole("textbox", { name: "Last Name" }).fill(employee.lastName);
         const idInput = this.employeeIdInput();
         await (0, test_1.expect)(idInput).toHaveValue(/\S/);
-        const employeeId = await idInput.inputValue();
+        const employeeId = (0, node_crypto_1.randomBytes)(5).toString("hex");
+        await idInput.fill(employeeId);
         await Promise.all([
             this.page.waitForURL(/\/web\/index\.php\/pim\/viewPersonalDetails\/empNumber\/\d+/, {
                 timeout: 30_000

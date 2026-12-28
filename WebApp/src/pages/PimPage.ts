@@ -1,4 +1,5 @@
 import { expect, Locator, Page } from "@playwright/test";
+import { randomBytes } from "node:crypto";
 import { EmployeeInput } from "../utils/employeeFactory";
 
 type CreatedEmployee = {
@@ -38,7 +39,8 @@ export class PimPage {
     await this.page.getByRole("textbox", { name: "Last Name" }).fill(employee.lastName);
     const idInput = this.employeeIdInput();
     await expect(idInput).toHaveValue(/\S/);
-    const employeeId = await idInput.inputValue();
+    const employeeId = randomBytes(5).toString("hex");
+    await idInput.fill(employeeId);
 
     await Promise.all([
       this.page.waitForURL(/\/web\/index\.php\/pim\/viewPersonalDetails\/empNumber\/\d+/, {

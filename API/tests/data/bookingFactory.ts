@@ -1,3 +1,5 @@
+export const crudBookingCount = 3;
+
 export type BookingPayload = {
   firstname: string;
   lastname: string;

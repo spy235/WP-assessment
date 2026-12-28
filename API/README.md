@@ -24,7 +24,7 @@ playwright.config.ts
 
 ## Scenarios covered
 
-1. Create multiple bookings with dynamic data.
+1. Create multiple bookings with dynamic data. Set `crudBookingCount` in [bookingFactory.ts](./tests/data/bookingFactory.ts) to change how many bookings are created (minimum 2).
 2. Retrieve and validate booking details.
 3. Update one booking and verify changes.
 4. Delete another booking and validate deletion.

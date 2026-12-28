@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { buildBookingPayload, BookingPayload } from "../data/bookingFactory";
+import { buildBookingPayload, BookingPayload, crudBookingCount } from "../data/bookingFactory";
 import { BookerClient } from "../support/bookerClient";
 
 test.describe("Restful Booker CRUD flow", () => {
@@ -9,14 +9,15 @@ test.describe("Restful Booker CRUD flow", () => {
     const createdPayloads: BookingPayload[] = [];
 
     await test.step("Create multiple bookings using dynamic test data", async () => {
-      for (let i = 0; i < 3; i += 1) {
+      expect(crudBookingCount, "Update and delete require two distinct bookings").toBeGreaterThanOrEqual(2);
+      for (let i = 0; i < crudBookingCount; i += 1) {
         const payload = buildBookingPayload();
         const created = await client.createBooking(payload);
         createdBookingIds.push(created.bookingid);
         createdPayloads.push(payload);
       }
 
-      expect(createdBookingIds).toHaveLength(3);
+      expect(createdBookingIds).toHaveLength(crudBookingCount);
     });
 
     await test.step("Retrieve and validate booking details", async () => {

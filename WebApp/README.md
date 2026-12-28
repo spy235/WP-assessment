@@ -13,6 +13,7 @@
   - `src/assertions/employeeAssertions.ts`
 - End-to-end lifecycle test:
   - `tests/orangehrm.employee-lifecycle.spec.ts`
+  - Replaces OrangeHRM's suggested Employee Id with a fresh random ID for each employee and uses the submitted ID for later lookups.
   - Waits for the employee list to load before clicking Search, verifies the response for the assigned Employee Id, and checks the result rows.
 - Reporting:
   - HTML report (`playwright-report/`)
